@@ -1,0 +1,6 @@
+{
+  "bridgeUnavailable": "桥接不可用",
+  "bridgeUnavailableDesc": "请在 BoomFlow 桌面应用中运行此界面。",
+  "checkAllegroAndLogs": "请检查 Allegro 状态和日志，然后重试。",
+  "bridgeNotAvailable": "桥接不可用。"
+}

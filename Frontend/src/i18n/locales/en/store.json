@@ -1,0 +1,6 @@
+{
+  "bridgeUnavailable": "Bridge unavailable",
+  "bridgeUnavailableDesc": "Run this UI inside the BoomFlow desktop app.",
+  "checkAllegroAndLogs": "Check Allegro state and logs, then retry.",
+  "bridgeNotAvailable": "Bridge not available."
+}

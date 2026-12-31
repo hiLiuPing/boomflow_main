@@ -1,0 +1,163 @@
+{
+  "tools": {
+    "autoRefdes": {
+      "title": "位号丝印自动摆放",
+      "keyword": "避让 · 预览 · 一键撤销",
+      "description": "Rust 空间哈希毫秒级自动摆放丝印/装配位号：精准避让焊盘、开窗过孔、实体与交叉，支持可视化预演、框选与单事务撤销。"
+    },
+    "routeCopy": {
+      "title": "跨板走线复用",
+      "keyword": "DDR · 异构叠层 · 双窗口",
+      "description": "双 Allegro 实时跨板复制 DDR/高速走线与回流过孔：支持 2D 叠加拖拽对齐、异构叠层与阻抗线宽重设、5 级智能改网与一键撤销。"
+    },
+    "silk": {
+      "title": "矢量丝印工具",
+      "keyword": "文字 · SVG · 标牌",
+      "description": "真矢量文字、SVG/图片/剪贴板与 16 种常用标牌，原生圆弧与 MOVE 摆放。"
+    },
+    "calculator": {
+      "title": "计算器",
+      "keyword": "线宽 · 过孔换算",
+      "description": "快速 PCB 相关计算。"
+    },
+    "exportSymbol": {
+      "title": "导出符号",
+      "keyword": "封装 · 焊盘导出",
+      "description": "从 Allegro 导出符号。"
+    },
+    "autoVia": {
+      "title": "自动过孔",
+      "keyword": "网络阵列打孔",
+      "description": "在网络上自动放置过孔。"
+    },
+    "diffViaKeepout": {
+      "title": "差分过孔挖空",
+      "keyword": "反焊盘 · 批量挖空",
+      "description": "为差分过孔生成胶囊形反焊盘（ROUTE KEEPOUT），支持点击与全板批量。"
+    },
+    "padCornerVoid": {
+      "title": "焊盘四角挖空",
+      "keyword": "圆角避铜 · 点选/框选",
+      "description": "点选或框选器件焊盘，自动在四角铺铜挖除圆角小方块（默认 10×10 mil，R2.5 mil），支持 Manual Void 与 Keepout。"
+    },
+    "quickXnet": {
+      "title": "快速设置 XNet",
+      "keyword": "点选/框选 · 自动配对",
+      "description": "单击或框选串联器件（电阻/电容/电感/排阻/共模），自动根据器件两侧网络生成 ESpice 模型并创建 XNet。"
+    },
+    "colorPreset": {
+      "title": "PCB 配色工具",
+      "keyword": "AD · PADS · KiCad",
+      "description": "一键切换 KiCad / AD / PADS / 自定义 192 色板层主题，支持 GND 着色、透明度调节、跨板提取与一键还原。"
+    },
+    "footprintHub": {
+      "title": "封装库工作台",
+      "keyword": "预览 · 焊盘 · 叠图 · 体检",
+      "description": "本地 .dra/.psm/.pad 缩略图检索与按尺寸间距反查、新建与编辑 .pad 焊盘、Datasheet 两点校准叠图、Visual Diff、全库体检与批量规范化微调。"
+    },
+    "libPath": {
+      "title": "封装库路径管理",
+      "keyword": "psm · pad · step",
+      "description": "可视化管理 Allegro 的 psmpath / padpath / steppath / devpath，支持空格路径、优先级排序、失效检测与临时/永久写入 env。"
+    },
+    "envShortcut": {
+      "title": "ENV 快捷键管理",
+      "keyword": "funckey · alias · env",
+      "description": "读取本机实际使用的 Allegro env 快捷键（funckey / alias），支持按键录制、冲突检测、一键启用/禁用，并在运行中 Allegro 实时生效。"
+    },
+    "quickGrids": {
+      "title": "快速网格",
+      "keyword": "mil / mm 切换",
+      "description": "快速切换工作网格。"
+    },
+    "layerView": {
+      "title": "快速换层",
+      "keyword": "层叠 · 光绘 · 快捷键",
+      "description": "接管并超越原生 Visibility 窗口：实时 RGB 层叠矩阵、全局常驻小键盘/自定义快捷键换层、光绘 1:1 巡检、快速配色与一键设光绘。"
+    },
+    "stackupManager": {
+      "title": "叠层与阻抗规则",
+      "keyword": "叠层 · 阻抗 · 规则管理器",
+      "description": "一键导入板厂预设/Excel/CSV/TCF/XML 叠层，自动写入 Allegro Cross-Section，2D 电磁场引擎批量求解各层单端/差分阻抗线宽线距并填入规则管理器。"
+    },
+    "quickExport": {
+      "title": "Gerber一键导出",
+      "keyword": "Gerber · 钻孔 · SMT · ZIP",
+      "description": "发板前 DFM 自检、RS-274X 光绘/钻孔/双面 PDF/DXF/IPC/SMT/iBOM 分步导出，支持嘉立创/华秋/Protel 规范重命名、自动打包 ZIP 与产物核验。"
+    },
+    "ibom": {
+      "title": "交互式位号图 (iBOM)",
+      "keyword": "位号图 · BOM · HTML",
+      "description": "从当前桥接工程或本地目录 .brd 导出并渲染交互式 PCB 位号图，支持正反面查看、网络高亮、贴片核对与独立 HTML 导出。"
+    },
+    "pcbDiff": {
+      "title": "PCB 全层对比",
+      "keyword": "全层 · 差异 · 报告",
+      "description": "对两份 Allegro PCB 进行全内外层走线/铜皮、丝印、阻焊、器件与网络深度比对，支持红绿叠加差异、卷帘滑块、闪烁对比、并排同步及离线 HTML 报告导出。"
+    },
+    "designQa": {
+      "title": "Design QA 体检台",
+      "keyword": "常规 · 封装 · 设计 · 电气 · 工艺 · SI · DFA",
+      "description": "完整 40 项 PCB QA 规则引擎（常规/封装/设计/电气/工艺/高速SI/装配DFA），支持工艺分层预设、跨分割与装配体检、自动切层缩放定位与 HTML/MD 报告导出。"
+    },
+    "dcIr": {
+      "title": "DC IR 压降仿真",
+      "keyword": "2.5D FVM · 3D 热力图 · 过孔载流",
+      "description": "零外部依赖纯 Rust 2.5D 有限体积直流压降与电热耦合仿真引擎：支持类 Ansys 3D 分层爆炸热力图、3D 过孔电流柱、动态电流流线、运行时守恒/收敛自证与 Allegro 热点直跳定位。"
+    },
+    "addDynShape": {
+      "title": "添加动态铜皮",
+      "keyword": "动态铜皮区域",
+      "description": "添加动态铜皮区域。"
+    },
+    "libraryCreator": {
+      "title": "一键建库（立创）",
+      "keyword": ".olb · 封装 · 3D",
+      "description": "搜索立创编号，直出 .olb、封装与 3D STEP。"
+    },
+    "customSkill": {
+      "title": "自定义 SKILL 托管",
+      "keyword": ".il 界面托管",
+      "description": "上传个人 .il 文件，在 BoomFlow 内接管 UI 渲染并联动 Allegro 执行。"
+    },
+    "captureReannotate": {
+      "title": "位号重新标注",
+      "keyword": "按页重排位号",
+      "description": "按原理图页面重新标注位号。"
+    },
+    "captureOffpage": {
+      "title": "跨页连接",
+      "keyword": "放置 · 替换 · 体检",
+      "description": "放置与原地替换 Off-Page、自动引线标号，并检查跨页缺失与孤立网络。"
+    },
+    "capturePartAnnotation": {
+      "title": "NC 标记",
+      "keyword": "空贴 · NC/*** 前缀",
+      "description": "为选中元器件批量标记或清除 NC/*** 前缀。"
+    },
+    "capturePropertyManager": {
+      "title": "属性管理&BOM",
+      "keyword": "编辑 · 定位 · BOM",
+      "description": "类 Excel 批量编辑 Capture 器件属性、点击定位原理图，并支持同类合并导出 BOM。"
+    },
+    "schDiff": {
+      "title": "原理图对比",
+      "keyword": ".DSN · 视觉 · 网表",
+      "description": "免装 OrCAD 直读二进制 .DSN 进行原理图多页视觉对比（红绿叠图/卷帘/闪烁/并排同步）、电气 BOM 与网络改名/N号漂移分析、CIS 变体切换、Capture 联动定位及离线 HTML 报告导出。"
+    },
+    "captureHoverTooltip": {
+      "title": "悬浮属性提示",
+      "keyword": "原生 Tooltip · 封装/参数",
+      "description": "鼠标悬浮原理图器件即时显示封装、参数、描述与自定义属性，支持热同步与脱离自启。"
+    }
+  },
+  "filters": {
+    "import": "导入",
+    "graphics": "图形",
+    "automation": "自动化",
+    "management": "管理",
+    "export": "导出",
+    "manufacturing": "制造",
+    "schematic": "原理图"
+  }
+}

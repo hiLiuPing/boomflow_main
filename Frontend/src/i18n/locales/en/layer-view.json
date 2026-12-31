@@ -1,0 +1,227 @@
+{
+  "header": {
+    "defaultTitle": "Quick Layer View",
+    "layerCount": "{{count}}L",
+    "filmCount": "{{count}} films",
+    "loading": "Reading stackup & films...",
+    "disconnected": "Waiting for Allegro...",
+    "globalOn": "All ON",
+    "globalOnTitle": "Show all layers (Global ON)",
+    "globalOff": "All OFF",
+    "globalOffTitle": "Hide all layers except board outline (Global OFF)",
+    "undoTitle": "Undo last visibility change (up to 25 steps)",
+    "refreshTitle": "Refresh stackup, RGB colors & artwork films",
+    "refPlane": "+ Ref Plane",
+    "refPlaneTitle": "Automatically include adjacent reference plane (GND / PWR) when soloing a layer",
+    "shadow": "Dim",
+    "shadowTitle": "Toggle Allegro Shadow Mode (dim inactive layers)",
+    "hotkeyGlobal": "Global HK",
+    "hotkeyToolOnly": "Page HK",
+    "hotkeyAltSafe": "Alt Safe",
+    "hotkeyToolOnlyAltSafe": "Page · Alt",
+    "hotkeyNumpadOnly": "Numpad HK",
+    "hotkeyToolOnlyNumpadOnly": "Page · Num",
+    "hotkeyOff": "HK Off",
+    "hotkeyPillTitle": "Click to configure layer hotkeys"
+  },
+  "colorPopover": {
+    "trigger": "Colors",
+    "triggerTitle": "Quickly switch PCB color themes or open full Color Tool",
+    "title": "Quick Color Presets",
+    "description": "Apply a calibrated EDA color theme and refresh layer swatches live",
+    "restore": "Restore",
+    "openFullTool": "Full Color Tool",
+    "presets": {
+      "ad": "Altium Designer (AD)",
+      "kicad": "KiCad Modern",
+      "lceda": "EasyEDA / LCEDA",
+      "padsGreen": "PADS Classic Green",
+      "padsRed": "PADS Classic Red",
+      "allegroSoft": "Allegro Soft Eye-Care"
+    }
+  },
+  "disconnectedAlert": "No bridged Allegro instance detected. You can still configure hotkeys and snapshots; stackup & artwork films load automatically once a .brd is open.",
+  "tabs": {
+    "stackup": "Layers",
+    "films": "Films & Aux",
+    "hotkeys": "Hotkeys"
+  },
+  "stackup": {
+    "title": "Stack-Up Matrix",
+    "clickHint": "Click name to Solo · Click swatch to toggle",
+    "empty": "No conductive layers loaded. Open a .brd file in Allegro.",
+    "colLayer": "Layer",
+    "toggleColTitle": "Toggle entire {{col}} column",
+    "toggleAllTitle": "Toggle all conductive layers",
+    "soloLayerTitle": "Solo {{name}}",
+    "toggleRowTitle": "Toggle all cells on {{name}}",
+    "negShort": "N"
+  },
+  "quick": {
+    "top": "Top",
+    "bottom": "Bottom",
+    "both": "T + B",
+    "swap": "Flip",
+    "swapTitle": "Quickly flip between TOP and BOTTOM"
+  },
+  "overlays": {
+    "title": "Sticky Overlays",
+    "hint": "Click to overlay ON / OFF",
+    "hintTop": "Follows Top · ON / OFF",
+    "hintBottom": "Follows Bottom · ON / OFF",
+    "hintBoth": "Both sides · ON / OFF",
+    "scopeTop": "Top",
+    "scopeBottom": "Bottom",
+    "scopeBoth": "Top & Bottom",
+    "tooltipOnScoped": "Overlay {{scope}} {{label}}",
+    "tooltipOnCurrent": "Overlay {{label}} for visible layers",
+    "tooltipOnSimple": "Show {{label}}",
+    "tooltipOff": "Hide {{label}}",
+    "silk": "Silk",
+    "mask": "Mask",
+    "place": "Place",
+    "keepout": "Keepout",
+    "drc": "DRC",
+    "outline": "Outline",
+    "ratsOn": "Rats ON",
+    "ratsOff": "Rats OFF"
+  },
+  "films": {
+    "title": "Artwork Films",
+    "quickSetup": "Auto Setup",
+    "quickSetupTitle": "Auto-configure standard artwork films for the current stackup (no Gerber files written)",
+    "openGerber": "Export Gerber",
+    "openGerberTitle": "Open 1-Click Gerber Export for full manufacturing settings",
+    "prev": "Prev",
+    "next": "Next",
+    "noActiveFilm": "Click a film below for 1:1 view",
+    "empty": "No artwork films defined in this board yet. Click Auto Setup to configure them.",
+    "applyFilmTitle": "Switch 1:1 to film {{name}} ({{count}} subclasses)",
+    "overlayFilmTitle": "Overlay film {{name}} onto current visibility"
+  },
+  "scenes": {
+    "placeTop": "Place Top",
+    "placeBot": "Place Bot",
+    "silkTop": "Silk Top",
+    "silkBot": "Silk Bot"
+  },
+  "process": {
+    "title": "Top / Bottom Aux Matrix",
+    "colType": "Layer Group",
+    "silk": "Silkscreen",
+    "soldermask": "Soldermask",
+    "pastemask": "Pastemask",
+    "assembly": "Assembly",
+    "placeBound": "Place Bound"
+  },
+  "snapshots": {
+    "title": "Cross-Board Snapshots",
+    "subtitle": "Indexed by layer order",
+    "placeholder": "Snapshot name (e.g. Top Routing)",
+    "save": "Save",
+    "delete": "Delete snapshot",
+    "defaultName": "Snapshot {{n}}"
+  },
+  "subclasses": {
+    "title": "Other Subclasses",
+    "placeholder": "Search subclasses (e.g. DXF, NCROUTE, DIMENSION)...",
+    "clear": "Clear search",
+    "empty": "No matching subclasses"
+  },
+  "hotkeys": {
+    "settingsTitle": "Hotkey Engine",
+    "status": {
+      "active": "Active ({{count}})",
+      "waitAllegro": "Wait Allegro",
+      "inactive": "Inactive",
+      "disabled": "Disabled"
+    },
+    "enableLabel": "Enable quick layer hotkeys",
+    "enableDesc": "Off by default; enable when needed. Intercepts only when Allegro or BoomFlow is foreground; supports top-row (1-9/0/-/=) and Numpad keys while smartly yielding to Allegro routing, command typing, dialogs, and env shortcuts",
+    "scopeLabel": "Active Scope",
+    "scopeGlobal": "Persistent",
+    "scopeToolOnly": "This Page Only",
+    "scopeGlobalDesc": "Once enabled, stays active across BoomFlow even on Home or minimized",
+    "scopeToolOnlyDesc": "Active only while viewing the Quick Layer View page",
+    "presetLabel": "Keymap Mode",
+    "presets": {
+      "smart": "Smart 1-9",
+      "altSafe": "Alt Safe",
+      "numpadOnly": "Numpad Only"
+    },
+    "presetBadge": {
+      "smart": "Default",
+      "altSafe": "Zero-Conflict",
+      "numpadOnly": "Main-Key Safe",
+      "custom": "Custom"
+    },
+    "presetDesc": {
+      "smart": "Press 1-9 / 0 / - / = when idle (mirrors Numpad) while smartly yielding to g5 & routing widths; Alt+1-9 for L10-L18",
+      "altSafe": "Uses Alt+1-9 / Alt+0 / Alt+- / Alt+= / Alt+~. Leaves bare digits, g5, trace widths, and Ctrl+1-9 100% untouched — even works mid-routing; Alt+Shift+1-9 for L10-L18",
+      "numpadOnly": "Listens only to Numpad Num1-9 / Num0 / Num- / Num+ / Num*. Leaves top-row 0-9, -/=, and main-keyboard env shortcuts 100% untouched; Alt+Num1-9 for L10-L18",
+      "custom": "Using custom bindings; pick any preset above to switch back in one click"
+    },
+    "presetApplied": {
+      "smart": "Switched to Smart 1-9 mode (direct digits + smart env guard)",
+      "altSafe": "Switched to Alt Zero-Conflict mode (Alt+1-9; bare keys & env 100% untouched)",
+      "numpadOnly": "Switched to Numpad Only mode (Num1-9; main keyboard 100% untouched)"
+    },
+    "respectEnvLabel": "Smart Allegro env compatibility",
+    "respectEnvDesc": "Automatically passes through digit keys and conflicting Ctrl+1-9 during routing/text commands, multi-key commands (e.g. g5/g10/ix), or when the Command bar/dialogs are focused",
+    "signalOnlyLabel": "Map numeric keys to signal layers only",
+    "signalOnlyDesc": "Skips GND/PWR planes on high-layer boards; in full mode Alt+1-9 (and non-conflicting Ctrl+1-9) maps L10-L18 and 0 always jumps to BOTTOM",
+    "syncActiveLabel": "Sync Allegro Active Layer on switch",
+    "syncActiveDesc": "Off by default (pure visibility switch without changing active routing layer); enable to also set Active Subclass",
+    "bindingsTitle": "Key Bindings",
+    "resetDefaults": "Reset Defaults",
+    "resetToast": "Restored default layer hotkeys",
+    "recordingPrompt": "Press any single key or combo (letters, digits, symbols, arrows/nav, Numpad, F1-F12, or Ctrl/Alt/Shift combos). Esc cancels, Backspace clears.",
+    "plusTenHint": "Alt+1-9 / Ctrl+1-9 = L10-L18 (respects env ~1-9)",
+    "plusTenHintAltSafe": "Alt+Shift+1-9 = L10-L18 (zero conflict with Ctrl+1-9)",
+    "plusTenHintNumpad": "Alt+Num1-9 / Ctrl+Num1-9 = L10-L18 (top row untouched)",
+    "pressKey": "Press key...",
+    "unbound": "Unbound",
+    "clearKey": "Clear binding",
+    "recordError": {
+      "reserved_system": "{{shortcut}} is reserved by Windows and cannot be bound",
+      "reserved_ime": "{{shortcut}} conflicts with IME shortcuts (mode / width / punctuation) and is blocked",
+      "reserved_edit": "{{shortcut}} is reserved for core edit/file shortcuts (copy/paste/undo/save) and is blocked",
+      "reserved_webview": "{{shortcut}} is reserved by BoomFlow / WebView (search/reload/zoom/devtools) and is blocked",
+      "unsupported": "Unsupported key; try another key or modifier combo"
+    },
+    "envConflictToast": "Bound {{shortcut}}, which overlaps Allegro env \"{{detail}}\" (fires when idle; yields while routing/typing)",
+    "envConflictTooltip": "Overlaps Allegro env \"{{detail}}\": triggers when idle and yields during routing/commands; pick another key or use Alt Safe for zero overlap",
+    "groups": {
+      "layers": "Direct Layer Jump",
+      "actions": "Step & Quick Actions",
+      "overlays": "Overlays & Artwork Slide"
+    },
+    "actions": {
+      "layerN": "Layer {{n}}",
+      "layerBot": "Bottom Layer",
+      "stepPrev": "Previous Layer",
+      "stepNext": "Next Layer",
+      "swap": "Flip Top / Bottom",
+      "undo": "Undo Layer Switch",
+      "allEtch": "Show All Conductive Layers",
+      "globalOn": "Global ON (All Layers & Aux)",
+      "silk": "Toggle Silkscreen Overlay",
+      "filmPrev": "Previous Artwork Film",
+      "filmNext": "Next Artwork Film"
+    }
+  },
+  "toast": {
+    "refreshed": "Synced {{design}} ({{layers}}L · {{films}} films)",
+    "loadFailed": "Failed to read board stackup & films",
+    "designChanged": "Allegro design changed — stackup & films refreshed",
+    "actionFailed": "Layer visibility action failed",
+    "artworkConfigured": "Configured {{count}} standard artwork films",
+    "artworkFailed": "Auto artwork setup failed",
+    "snapshotSaved": "Saved snapshot \"{{name}}\"",
+    "snapshotFailed": "Failed to save visibility snapshot",
+    "colorApplied": "Applied \"{{preset}}\" theme ({{layers}} layers updated)",
+    "colorFailed": "Failed to apply color preset",
+    "colorRestored": "Restored previous color theme",
+    "colorRestoreFailed": "Failed to restore color theme (no session backup)"
+  }
+}

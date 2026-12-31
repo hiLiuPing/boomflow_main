@@ -1,0 +1,163 @@
+{
+  "tools": {
+    "autoRefdes": {
+      "title": "Auto RefDes Placement",
+      "keyword": "Avoid · Preview · Undo",
+      "description": "Millisecond Rust spatial-hash silkscreen & assembly RefDes placement avoiding pads, untented vias, bodies & crossings with interactive preview and 1-click Undo."
+    },
+    "routeCopy": {
+      "title": "Cross-Board Route Copy",
+      "keyword": "DDR · Stackup · Dual PCB",
+      "description": "Live dual-Allegro route transfer for DDR & high-speed buses: 2D overlay drag alignment, heterogeneous stackup & impedance width remapping, 5-level net inference, and 1-click Undo."
+    },
+    "silk": {
+      "title": "Vector Silkscreen",
+      "keyword": "Text · SVG · Marks",
+      "description": "True-vector text, SVG/image/clipboard & 16 PCB marks with native arcs & MOVE."
+    },
+    "calculator": {
+      "title": "Calculator",
+      "keyword": "Trace · Via Math",
+      "description": "Quick PCB-related calculations."
+    },
+    "exportSymbol": {
+      "title": "Export Symbol",
+      "keyword": "Symbols & Pads",
+      "description": "Export symbols from Allegro."
+    },
+    "autoVia": {
+      "title": "Auto Via",
+      "keyword": "Net Via Matrix",
+      "description": "Automatically place vias on nets."
+    },
+    "diffViaKeepout": {
+      "title": "Diff Via Keepout",
+      "keyword": "Anti-Pad · Batch",
+      "description": "Create capsule anti-pad route keepouts for differential vias (click or board-wide batch)."
+    },
+    "padCornerVoid": {
+      "title": "Pad Corner Void",
+      "keyword": "Corner Cutout · Pick",
+      "description": "Click or box-select component pads to cut rounded square voids (default 10×10 mil, R2.5 mil) at all four corners."
+    },
+    "quickXnet": {
+      "title": "Quick XNet",
+      "keyword": "Pick / Box · Auto Pair",
+      "description": "Click or box-select series components (R/C/L/resistor packs/CMCs) to automatically assign ESpice models and create XNets from the nets on both sides."
+    },
+    "colorPreset": {
+      "title": "PCB Color Tool",
+      "keyword": "AD · PADS · KiCad",
+      "description": "One-click KiCad / AD / PADS / custom 192-color PCB themes with GND highlighting, transparency, board capture and rollback."
+    },
+    "footprintHub": {
+      "title": "Footprint Workbench",
+      "keyword": "Browse · Pad · Diff · Audit",
+      "description": "Browse local .dra/.psm/.pad libraries, create & edit .pad padstacks, overlay datasheet images with 2-point calibration, visual diff footprints, audit & batch normalize."
+    },
+    "libPath": {
+      "title": "Library Paths",
+      "keyword": "psm · pad · step",
+      "description": "Manage Allegro psmpath, padpath, steppath & devpath with priority ordering, missing-dir detection, and session/env persistence."
+    },
+    "envShortcut": {
+      "title": "ENV Shortcuts",
+      "keyword": "funckey · alias · env",
+      "description": "Read your active Allegro env shortcuts (funckey & alias), record keys, detect conflicts, and apply changes live without restarting Allegro."
+    },
+    "quickGrids": {
+      "title": "Quick Grids",
+      "keyword": "mil / mm Presets",
+      "description": "Quickly switch the working grid."
+    },
+    "layerView": {
+      "title": "Quick Layer View",
+      "keyword": "Stackup · Films · Hotkeys",
+      "description": "Flexible Allegro Visibility replacement with live RGB stackup matrix, persistent Numpad/custom hotkeys, artwork film preview, quick color themes, and one-click artwork setup."
+    },
+    "stackupManager": {
+      "title": "Stackup & Impedance",
+      "keyword": "Stackup · Impedance · CM Rules",
+      "description": "One-click import stackups (Fab presets, Excel/CSV, Allegro TCF/XML, or live board), auto-apply Allegro Cross-Section, 2D EM solve per-layer SE/Diff impedances, and populate Constraint Manager."
+    },
+    "quickExport": {
+      "title": "1-Click Gerber Export",
+      "keyword": "Gerber · Drill · SMT · ZIP",
+      "description": "Pre-flight DFM check, RS-274X Gerber/NC drill/dual PDF/DXF/IPC/SMT/iBOM staged export, JLCPCB/HQPCB/Protel auto-renaming, ZIP packaging & verification."
+    },
+    "ibom": {
+      "title": "Interactive BOM (iBOM)",
+      "keyword": "PCB · BOM · HTML",
+      "description": "Export and render Interactive HTML BOM directly from the bridged Allegro board or local .brd directories, with front/back views, net highlighting, assembly checklist, and standalone HTML export."
+    },
+    "pcbDiff": {
+      "title": "PCB Diff Tool",
+      "keyword": "All Layers · XOR · Report",
+      "description": "Compare two Allegro PCB designs across all outer & inner copper layers, silkscreen, soldermask, components, and nets with pixel-exact XOR overlay, swipe curtain, blink, side-by-side sync, and offline HTML report export."
+    },
+    "designQa": {
+      "title": "PCB Design QA",
+      "keyword": "General · Package · Design · Elec · Process · SI · DFA",
+      "description": "Full 40-rule PCB QA engine (General, Package, Design, Electrical, Process, Signal Integrity, Assembly DFA) with process profiles, exact layer focus, RefDes misplacement links, Undo-safe dangling cleanup, and HTML/MD reports."
+    },
+    "dcIr": {
+      "title": "DC IR Drop & Via Sim",
+      "keyword": "2.5D FVM · 3D Thermal · Via Load",
+      "description": "Zero-dependency pure-Rust 2.5D FVM DC IR drop, current density & electro-thermal solver with Ansys-style 3D exploded layer heatmaps, 3D via current columns, animated flow lines, runtime KCL/convergence verification & live Allegro spotlight focus."
+    },
+    "addDynShape": {
+      "title": "Add Dynamic Shape",
+      "keyword": "Dynamic Copper",
+      "description": "Add dynamic copper shapes."
+    },
+    "libraryCreator": {
+      "title": "1-Click Library (LCSC)",
+      "keyword": ".olb · Footprints · 3D",
+      "description": "Search LCSC parts to generate .olb, Allegro footprints & 3D STEP."
+    },
+    "customSkill": {
+      "title": "Custom SKILL Host",
+      "keyword": ".il UI Host",
+      "description": "Upload personal .il scripts to render axlForm UI in BoomFlow and execute live in Allegro."
+    },
+    "captureReannotate": {
+      "title": "RefDes Reannotate",
+      "keyword": "By Schematic Page",
+      "description": "Re-annotate reference designators by schematic page."
+    },
+    "captureOffpage": {
+      "title": "Off-Page",
+      "keyword": "Place · Replace · Audit",
+      "description": "Place or replace Off-Page connectors, auto-wire labels, and audit cross-page nets."
+    },
+    "capturePartAnnotation": {
+      "title": "NC Marker",
+      "keyword": "No-Connect · NC/***",
+      "description": "Batch mark or clear NC/*** Value prefixes on selected parts."
+    },
+    "capturePropertyManager": {
+      "title": "Property Manager & BOM",
+      "keyword": "Edit · Locate · BOM",
+      "description": "Batch edit Capture part properties in an Excel-like table, click to locate, and export grouped BOM."
+    },
+    "schDiff": {
+      "title": "Schematic Diff",
+      "keyword": ".DSN · XOR · Netlist",
+      "description": "Zero-OrCAD binary .DSN schematic diff with multi-page visual comparison (XOR overlay, swipe, blink, side-by-side), electrical BOM & net rename/N-drift detection, CIS variants, Capture live locate, and offline HTML reports."
+    },
+    "captureHoverTooltip": {
+      "title": "Hover Property Tooltip",
+      "keyword": "Native Tooltip · Props",
+      "description": "Show PCB Footprint, Value, Description, and custom properties directly on OrCAD Capture hover."
+    }
+  },
+  "filters": {
+    "import": "Import",
+    "graphics": "Graphics",
+    "automation": "Automation",
+    "management": "Management",
+    "export": "Export",
+    "manufacturing": "Manufacturing",
+    "schematic": "Schematic"
+  }
+}
